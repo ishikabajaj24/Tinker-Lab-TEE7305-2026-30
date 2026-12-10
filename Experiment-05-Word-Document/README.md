@@ -7,4 +7,4 @@ Create and format professional documents in Microsoft Word using styles, tables,
 - [PDF version](Experiment-05-Word-Document.pdf)
 
 ## Output
-![Output](output.png)
+![Output](outputt.png)
