@@ -6,4 +6,4 @@ Design a webpage using hyperlinks, images and navigation elements for an educati
 [index.html](index.html)
 
 ## Output
-![Output 1](output.png)
+![Output](output.png)
